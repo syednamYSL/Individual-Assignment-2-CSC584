@@ -1,8 +1,8 @@
 
 # Student Profile Management System
-**Student Name: SYED MUHAMMAD KAMAL NA'IM BIN SYED MOHD KHOMSAH
+** Student Name: SYED MUHAMMAD KAMAL NA'IM BIN SYED MOHD KHOMSAH
 
-**Student ID: 2025178587
+** Student ID: 2025178587
 
 ## Description
 A Java Web Application developed using the MVC (Model-View-Controller) architecture. The system allows users to store and manage student profiles using Servlet, JavaBean, JDBC, JSP, and Apache Derby (Java DB).
